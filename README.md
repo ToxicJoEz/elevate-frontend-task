@@ -1,16 +1,45 @@
-# React + Vite
+# Elevate Post App – React Post Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 📝 What is the project about
 
-Currently, two official plugins are available:
+**Elevate Post App** is a simple post-style web application built with **ReactJS**.  
+It allows users to create and submit posts with a title, body, and author using a clean and responsive interface.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+The app uses:
 
-## React Compiler
+- **Formik** and **Yup** for form handling and validation
+- **Axios** for API requests
+- **Sonner** for modern toast notifications
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+All posts are sent to the public **JSONPlaceholder API**, which simulates post creation requests.
 
-## Expanding the ESLint configuration
+This project was built as part of the **Elevate Frontend Advanced Bootcamp Task**, focusing on:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Pixel-perfect UI based on the provided Figma design
+- Clean, maintainable, and scalable React architecture
+- Proper form validation and error handling
+- Smooth user experience with toast feedback and redirect on success
+
+---
+
+## ⚙️ How to install dependencies
+
+1. Clone the repository:
+
+   git clone https://github.com/ToxicJoEz/elevate-frontend-task
+
+2. Navigate into the project folder:
+
+   cd frontend-elevate-task
+
+3. Install the dependencies:
+
+   npm install
+
+4. Run the development server:
+
+   npm run dev
+
+5. Then open your browser and visit:
+
+   http://localhost:5173
