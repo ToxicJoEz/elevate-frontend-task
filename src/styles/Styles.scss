@@ -1,0 +1,218 @@
+* {
+  box-sizing: border-box;
+}
+
+//Navigation bar
+nav {
+  background-color: rgba(255, 255, 255, 0.5);
+  backdrop-filter: blur(16px);
+  padding: 16px 24px;
+  color: white;
+  font-weight: 600;
+}
+
+//Layout background
+.Layout {
+  background-image: url("../assets/background.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+}
+
+//Main content area
+.page-content {
+  width: 80%; // i made it 80% instead if the fixed 1200px in the design because it won't be responsive on bigger screens like mine and would look so small
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+//Back to home button
+.back-to-home {
+  background-color: rgba(255, 255, 255, 0.75);
+  width: 132px;
+  height: 39px;
+  border-radius: 18px;
+  color: rgba(26, 26, 26, 1);
+  font-weight: 600;
+  font-size: 14px;
+  padding: 10px 6px;
+}
+
+//Succes toast
+.success-toast {
+  background: rgba(26, 26, 26, 1) !important;
+  color: rgba(255, 255, 255, 1) !important;
+  border: none !important;
+  font-weight: 400 !important;
+  font-size: 16px !important;
+  width: 464px !important;
+}
+
+//Post lost page (Home)
+.post-list {
+  background-color: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(16px);
+
+  h1 {
+    font-weight: 600;
+  }
+  .post-list-header {
+    background-color: rgba(255, 255, 255, 1);
+    padding: 18px 16px;
+    border-top-left-radius: inherit;
+    border-top-right-radius: inherit;
+  }
+
+  .post-list-search {
+    background-color: rgba(0, 0, 0, 0.1);
+    padding: 18px 16px;
+    border: 1px solid rgba(0, 0, 0, 0.15);
+  }
+
+  .search-input {
+    background-color: rgba(255, 255, 255, 1);
+    width: 100%;
+  }
+
+  .custom-select-arrow {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    background-image: url("../assets/chevron-down.svg");
+    background-repeat: no-repeat;
+    background-position: right 0.75rem center;
+  }
+
+  .post-list-item {
+    padding: 18px 16px;
+    font-weight: 500;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.15);
+    transition: 0.3s ease-in-out all;
+  }
+  .post-list-item:hover {
+    background-color: rgba(255, 255, 255, 0.5);
+  }
+
+  .post-list-pagination {
+    background-color: rgba(255, 255, 255, 1);
+    padding: 24px 10px;
+    border-bottom-left-radius: inherit;
+    border-bottom-right-radius: inherit;
+  }
+
+  .post-list-pagination button {
+    width: 32px;
+    height: 32px;
+    border: 1px solid rgba(241, 241, 241, 1);
+    border-radius: 50%;
+  }
+}
+
+//Single Post Page
+.post {
+  background-color: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(16px);
+  min-height: 84vh;
+
+  h1 {
+    font-weight: 700;
+    font-size: 36px;
+  }
+
+  .post-header {
+    background: linear-gradient(
+      to bottom,
+      rgba(33, 96, 154, 0.75),
+      rgba(0, 37, 74, 0.75)
+    );
+    border-top-left-radius: inherit;
+    border-top-right-radius: inherit;
+    color: white;
+    padding: 24px 16px;
+    height: 42vh;
+  }
+
+  .post-content {
+    padding: 24px;
+    font-weight: 400;
+    font-size: 18px;
+  }
+}
+
+// Create Post Page
+.create-post {
+  background-color: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(16px);
+  min-height: 85vh;
+
+  h1 {
+    font-weight: 600;
+  }
+
+  .create-post-header {
+    background-color: rgba(255, 255, 255, 1);
+    padding: 18px 16px;
+    border-top-left-radius: inherit;
+    border-top-right-radius: inherit;
+  }
+
+  .create-post-form {
+    background-color: rgba(255, 255, 255, 1);
+    padding: 24px 36px;
+    width: 70%;
+    border-radius: 12px;
+    min-height: 72vh;
+  }
+
+  label {
+    font-weight: 600;
+    font-size: 16px;
+  }
+
+  input,
+  textarea,
+  select {
+    background-color: rgba(0, 0, 0, 0.1);
+    border-radius: 16px;
+    padding: 16px;
+    border: none;
+    font-size: 16px;
+    outline: none;
+  }
+
+  textarea {
+    height: 126px;
+  }
+
+  select {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    background-image: url("../assets/chevron-down.svg");
+    background-repeat: no-repeat;
+    background-position: right 1rem center;
+    background-size: 20px;
+    color: rgba(51, 51, 51, 1);
+  }
+
+  button {
+    background-color: rgba(51, 51, 51, 1);
+    color: white;
+    padding: 12px;
+    border-radius: 12px;
+    width: 407px;
+    height: 51px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+  }
+
+  button:hover {
+    background-color: rgba(33, 33, 33, 1);
+  }
+
+  .creat-post-error {
+    color: red;
+    font-weight: 400;
+    font-size: 14px;
+  }
+}
